@@ -1,10 +1,11 @@
 {
   "an_universitar": "2026-2027",
-  "etapa": "L02",
+  "etapa": "L03",
   "etape_publicate": [
     "00",
     "L01",
-    "L02"
+    "L02",
+    "L03"
   ],
   "fisiere": {
     "2026/00_Organizare/student/Catalog_proiecte.docx": "85cbf3ff3c181fd4f239ce1bb3996ae4e301fbb59b3596da12bbbbd737460997",
@@ -21,6 +22,10 @@
     "2026/L02/student/Suport_laborator.docx": "d09166ebfe468cec25dfd90f6c95d1f65101d05d6a251fa87fb39ad8324fa2fe",
     "2026/L02/student/Suport_laborator.pdf": "186a8dbda7622d78eb5ee17fe3ed2ab1837e79151bc4f34954671a6d08c648b6",
     "2026/L02/student/exemple/L02_colectii.py": "0f18ae7d299302785a69407a626d533f270ad2448fff02223b52c863c5dfbec8",
-    "2026/L02/student/gitignore.txt": "5a19ad7ed741b32ab075ee52e4724e8a62c6f6567693e8ca54c5fe661ea2a99e"
+    "2026/L02/student/gitignore.txt": "5a19ad7ed741b32ab075ee52e4724e8a62c6f6567693e8ca54c5fe661ea2a99e",
+    "2026/L03/student/Suport_laborator.docx": "ee92f361edf01459de6f0fc96968158a9d3e5cb351564eee35e5af91cf361cc0",
+    "2026/L03/student/Suport_laborator.pdf": "3c42484932626aa5150b96f651efcd62da0f4c4940bc87f2da68a1e6f913c922",
+    "2026/L03/student/exemple/task_core/logica.py": "7d47185385b7069c3050b2b063b58de44cfc009191211fae219b3f17f6d741d5",
+    "2026/L03/student/exemple/task_core/main.py": "160f811c631d661f1a702e7b2ec50d6705b563b8d1d437c24b10dc19aa59a390"
   }
 }
